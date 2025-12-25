@@ -1,1 +1,1 @@
-### Thingking Machine
+### Hypothesizing Machine

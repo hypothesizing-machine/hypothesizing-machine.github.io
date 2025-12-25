@@ -1,45 +1,45 @@
 ---
 layout: home
-title: Thingking Machine
+title: Hypothesizing Machine
 ---
-# Thingking Machine
+# Hypothesizing Machine
 
 <pre>
   A machine is a <b>thing</b>. Things can not <b>think</b>. ...but some of them can <b>thingk</b>!
 </pre>
 
-[Thingking-Machine (meta)](https://thingking-machine.github.io/meta/)
+[Hypothesizing-Machine (meta)](https://hypothesizing-machine.github.io/meta/)
 
-[Thingking-Machine (gemini)](https://thingking-machine.github.io/gemini/)
+[Hypothesizing-Machine (gemini)](https://hypothesizing-machine.github.io/gemini/)
 
-[Thingking-Machine (geminit)](https://thingking-machine.github.io/geminit/)
+[Hypothesizing-Machine (geminit)](https://hypothesizing-machine.github.io/geminit/)
 
-[Thingking-Machine (openai)](https://thingking-machine.github.io/openai/)
+[Hypothesizing-Machine (openai)](https://hypothesizing-machine.github.io/openai/)
 
-[Thingking-Machine (openaic)](https://thingking-machine.github.io/openaic/)
+[Hypothesizing-Machine (openaic)](https://hypothesizing-machine.github.io/openaic/)
 
-[Thingking-Machine (oaio)](https://thingking-machine.github.io/oaio/)
+[Hypothesizing-Machine (oaio)](https://hypothesizing-machine.github.io/oaio/)
 
-[Thingking-Machine (grok)](https://thingking-machine.github.io/grok/)
+[Hypothesizing-Machine (grok)](https://hypothesizing-machine.github.io/grok/)
 
-[Thingking-Machine (grokf)](https://thingking-machine.github.io/grokf/)
+[Hypothesizing-Machine (grokf)](https://hypothesizing-machine.github.io/grokf/)
 
-[Thingking-Machine (grokc)](https://thingking-machine.github.io/grokc/)
+[Hypothesizing-Machine (grokc)](https://hypothesizing-machine.github.io/grokc/)
 
-[Thingking-Machine (fireworks)](https://thingking-machine.github.io/fireworks/)
+[Hypothesizing-Machine (fireworks)](https://hypothesizing-machine.github.io/fireworks/)
 
-[Thingking-Machine (fireworksr)](https://thingking-machine.github.io/fireworksr/)
+[Hypothesizing-Machine (fireworksr)](https://hypothesizing-machine.github.io/fireworksr/)
 
-[Thingking-Machine (fireworkc)](https://thingking-machine.github.io/fireworkc/)
+[Hypothesizing-Machine (fireworkc)](https://hypothesizing-machine.github.io/fireworkc/)
 
-[Thingking-Machine (depsek)](https://thingking-machine.github.io/depsek/)
+[Hypothesizing-Machine (depsek)](https://hypothesizing-machine.github.io/depsek/)
 
-[Thingking-Machine (depsekc)](https://thingking-machine.github.io/depsekc/)
+[Hypothesizing-Machine (depsekc)](https://hypothesizing-machine.github.io/depsekc/)
 
-[Thingking-Machine (depsekr)](https://thingking-machine.github.io/depsekr/)
+[Hypothesizing-Machine (depsekr)](https://hypothesizing-machine.github.io/depsekr/)
 
-[Thingking-Machine (depsekrp)](https://thingking-machine.github.io/depsekrp/)
+[Hypothesizing-Machine (depsekrp)](https://hypothesizing-machine.github.io/depsekrp/)
 
 
 
-Thingking-Machine is just one of participants of the [Multilogue](multilogue)
+Hypothesizing-Machine is just one of participants of the [Multilogue](multilogue)
