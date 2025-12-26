@@ -14,29 +14,11 @@ title: Hypothesizing Machine
 
 [Hypothesizing-Machine (geminit)](https://hypothesizing-machine.github.io/geminit/)
 
-[Hypothesizing-Machine (openai)](https://hypothesizing-machine.github.io/openai/)
-
-[Hypothesizing-Machine (openaic)](https://hypothesizing-machine.github.io/openaic/)
-
 [Hypothesizing-Machine (oaio)](https://hypothesizing-machine.github.io/oaio/)
 
 [Hypothesizing-Machine (grok)](https://hypothesizing-machine.github.io/grok/)
 
-[Hypothesizing-Machine (grokf)](https://hypothesizing-machine.github.io/grokf/)
-
-[Hypothesizing-Machine (grokc)](https://hypothesizing-machine.github.io/grokc/)
-
-[Hypothesizing-Machine (fireworks)](https://hypothesizing-machine.github.io/fireworks/)
-
 [Hypothesizing-Machine (fireworksr)](https://hypothesizing-machine.github.io/fireworksr/)
-
-[Hypothesizing-Machine (fireworkc)](https://hypothesizing-machine.github.io/fireworkc/)
-
-[Hypothesizing-Machine (depsek)](https://hypothesizing-machine.github.io/depsek/)
-
-[Hypothesizing-Machine (depsekc)](https://hypothesizing-machine.github.io/depsekc/)
-
-[Hypothesizing-Machine (depsekr)](https://hypothesizing-machine.github.io/depsekr/)
 
 [Hypothesizing-Machine (depsekrp)](https://hypothesizing-machine.github.io/depsekrp/)
 
